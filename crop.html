@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crop Recommendation | KrishiAI</title>
+  <link rel="stylesheet" href="crop.css" />
+</head>
+<body>
+  <header class="sticky-header">
+    <div class="header-inner">
+      <img src="https://play-lh.googleusercontent.com/M2NFVghcTyaiIJ6O_ptQj5p1tWlNhTvweTMsdWaauXXtJ_sv9lC8BhmjMLVmJ80jvtE" alt="KrishiAI logo" class="logo" />
+      <h1>KrishiAI</h1>
+    </div>
+    <p>Your Sustainable Farming Advisor</p>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="crop.html" class="active">🌱 Crop Recommendation</a>
+      <a href="pest.html" class="disabled">🦟 Pest Detection (Soon)</a>
+      <a href="weather.html" class="disabled">☁ Weather Advisory (Soon)</a>
+    </nav>
+  </header>
+  <div class="main-container">
+    <section class="hero">
+      <h2>Crop Recommendation</h2>
+      <p>Enter your soil and weather parameters to get AI-driven crop suggestions.</p>
+    </section>
+    <form id="cropForm" class="crop-form">
+      <div class="input-group">
+        <label for="N">Nitrogen (N)</label>
+        <input type="number" id="N" name="N" required placeholder="e.g. 90" />
+      </div>
+      <div class="input-group">
+        <label for="P">Phosphorus (P)</label>
+        <input type="number" id="P" name="P" required placeholder="e.g. 42" />
+      </div>
+      <div class="input-group">
+        <label for="K">Potassium (K)</label>
+        <input type="number" id="K" name="K" required placeholder="e.g. 43" />
+      </div>
+      <div class="input-group">
+        <label for="temperature">Temperature (°C)</label>
+        <input type="number" step="0.1" id="temperature" name="temperature" required placeholder="e.g. 25.5" />
+      </div>
+      <div class="input-group">
+        <label for="rainfall">Rainfall (mm)</label>
+        <input type="number" step="0.1" id="rainfall" name="rainfall" required placeholder="e.g. 100" />
+      </div>
+      <div class="input-group">
+        <label for="humidity">Humidity (%)</label>
+        <input type="number" step="0.1" id="humidity" name="humidity" required placeholder="e.g. 85" />
+      </div>
+      <div class="input-group">
+        <label for="soil_type">Soil Type</label>
+        <select id="soil_type" name="soil_type" required>
+          <option value="" disabled selected>Select Soil Type</option>
+          <option value="Loam">Loam</option>
+          <option value="Sandy">Sandy</option>
+          <option value="Clay">Clay</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label for="ph">pH Level</label>
+        <input type="number" step="0.01" id="ph" name="ph" required placeholder="e.g. 6.5" />
+      </div>
+      <button type="submit" class="action-btn">Get Crop Recommendation</button>
+    </form>
+    <div id="result" class="result-box hidden"></div>
+  </div>
+  <footer>
+    <p>&copy; 2025 KrishiAI Project</p>
+  </footer>
+  <script src="crop.js"></script>
+</body>
+</html>

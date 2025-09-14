@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather Advisory | KrishiAI</title>
+  <link rel="stylesheet" href="weather.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Weather Advisory</h2>
+    <form id="weatherForm">
+      <label for="location">Enter Location (City or PIN Code):</label>
+      <input type="text" id="location" name="location" required placeholder="e.g. Ludhiana or 141001" />
+      <button type="button" class="auto-locate" id="btnAutoLocate">Use My Location</button>
+      <label for="crop">Select Crop:</label>
+      <select id="crop" name="crop" required>
+        <option value="" disabled selected>Select a crop</option>
+        <option value="rice">Rice</option>
+        <option value="wheat">Wheat</option>
+        <option value="cotton">Cotton</option>
+        <option value="jute">Jute</option>
+        <option value="maize">Maize</option>
+        <option value="coconut">Coconut</option>
+      </select>
+      <button type="submit">Get Advisory</button>
+    </form>
+    <div id="results" class="results" aria-live="polite"></div>
+  </div>
+  <script src="weather.js"></script>
+</body>
+</html>
